@@ -43,3 +43,7 @@ data/stream_in/
 spark-warehouse/
 metastore_db/
 data/bench_tmp/
+
+# Du lieu that Helsinki (HSL)
+data/bronze/
+data/gtfs/

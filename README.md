@@ -1,61 +1,46 @@
-# 1/ Setup
-```bash
-docker compose up -d
-pip install -r requirements.txt
-```
-# 2/ Ingest Data
-```bash
-python src/ingestion/data_ingest.py
-```
-# 3/ Batch/Stream data
-**Batch: generate historical CSV file by number of days `<days>` and trips per direction/day `<trips>`**
-```bash
-python src/ingestion/bus_gps_simulator.py batch --days <days> --trips <trips>
-```
-**Stream: publish GPS stream to Kafka with a `<seconds>` interval between batches**
-```bash
-python src/ingestion/bus_gps_simulator.py stream --interval <seconds>
-```
-# 4/ Initialize bucket and load data into Bronze MiniIO
-```bash
-python src/ingestion/bronze_ingestor.py
-```
-# 5/ Load seed data into postgres
-```bash
-python src/ingestion/seed_postgres.py
-```
-# 6/ Spark: Batch ETL (Bronze -> Silver) và Gold Feature Store
-```bash
-python -m src.processing.batch.spark_batch_etl
-python -m src.processing.batch.create_feature_store
-```
-Chạy không cần MinIO (ghi vào `data/lake/`): thêm biến môi trường `STORAGE_MODE=local`.
+# Helsinki Bus ETA
 
-# 7/ Spark Structured Streaming (Kafka -> geofencing -> Postgres + Silver)
-```bash
-python -m src.processing.streaming.spark_streaming_geofencing
+Dự báo thời gian xe buýt tới trạm (ETA) trên dữ liệu thật của Helsinki (HSL).
+
+Project cá nhân, phát triển tiếp từ BTL nhóm môn Big Data (CO3137, HCMUT) về hệ thống xe buýt TP.HCM. Bản BTL dùng dữ liệu giả lập; project này thay bằng GPS thật để mô hình được đánh giá đúng.
+
+## Trạng thái
+
+- [x] Bộ gom dữ liệu thật từ HSL
+- [ ] Ghép dữ liệu thành đoạn trạm → trạm, khoảng cách đo theo lộ trình (polyline)
+- [ ] Chia train / validation / test theo thời gian
+- [ ] So sánh: lịch chạy, trung bình lịch sử, Kalman, LightGBM, LightGBM + tốc độ trực tiếp
+- [ ] Đổi schema, API và web sang mạng lưới Helsinki
+- [ ] Tìm chuyến từ A đến B
+- [ ] Đưa lên cloud, đo tải nhiều người dùng
+
+Những mục chưa đánh dấu thì code hiện vẫn là bản BTL, chạy với dữ liệu giả lập TP.HCM.
+
+## Gom dữ liệu
+
 ```
-Test offline với thư mục JSON thay Kafka:
-`... --source json_dir --input-dir <dir> --once --no-postgres`
-
-Chi tiết schema từng tầng: xem `docs/medallion_schema.md`.
-
-# 8/ Benchmark hiệu năng Spark (task 5, Chương 3)
-```bash
-# Sinh các tập dữ liệu (xem ước lượng dung lượng trong src/benchmark/gen_data.py)
-python -m src.benchmark.gen_data --name S --days 1 --trips 4
-python -m src.benchmark.gen_data --name M --days 1 --trips 20
-
-# Batch: nhiều kích cỡ + nhiều cấu hình (shuffle partitions, broadcast, cache, nén Parquet)
-python -m src.benchmark.run_batch_benchmark --dataset S=data/history/bench_S.csv \
-    --dataset M=data/history/bench_M.csv --repeats 2
-
-# Streaming: terminal 1 bật job có ghi số đo, terminal 2 phát tải theo từng mức
-STREAM_METRICS_FILE=results/stream_metrics.jsonl python -m src.processing.streaming.spark_streaming_geofencing
-python -m src.benchmark.kafka_load_generator --rates 200,500,1000,2000 --duration 60
-
-# Biểu đồ + bảng số -> results/benchmark_report.md, results/figures/
-python -m src.benchmark.make_report
+python -m venv .venv
+.venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
+pip install -r requirements-collector.txt
+python -m src.ingestion.hsl.collector --minutes 5   # chạy thử
+python -m src.ingestion.hsl.check_data              # xem đã gom được gì
+python -m src.ingestion.hsl.fetch_gtfs              # lịch chạy, tải lại mỗi tuần
+python -m src.ingestion.hsl.collector               # chạy lâu dài, Ctrl+C để dừng
 ```
-Biến môi trường cấu hình Spark (ghi đè khi benchmark): `SPARK_SHUFFLE_PARTITIONS`,
-`SPARK_BROADCAST_THRESHOLD_MB`, `USE_BROADCAST`, `CACHE_SILVER`, `PARQUET_COMPRESSION`, `SPARK_DRIVER_MEMORY`.
+
+Chạy lệnh từ thư mục gốc của repo. Dữ liệu nằm trong `data/bronze` và `data/gtfs`, không đưa lên git. Ý nghĩa các cột: [docs/du_lieu_hsl.md](docs/du_lieu_hsl.md).
+
+## Phần kế thừa từ BTL
+
+| Phần | Người làm | Kế hoạch |
+|---|---|---|
+| Kafka, Docker, simulator, nạp dữ liệu (`src/ingestion`, `docker-compose.yml`) | Phát | Giữ hạ tầng, thay simulator bằng HSL |
+| Spark batch, streaming, Gold (`src/processing`, `src/benchmark`) | Nhật | Sửa theo dữ liệu mới |
+| API và web (`src/backend`, `frontend`) | Minh | Đổi mạng lưới, thêm tìm chuyến |
+| Mô hình ETA và khách (`src/ml`) | Nguyên | Giữ ETA, bỏ dự báo khách |
+
+Lịch sử commit của cả nhóm được giữ nguyên. Tag `btl-co3137` là bản BTL cuối cùng; hướng dẫn chạy bản đó ở [docs/btl_huong_dan.md](docs/btl_huong_dan.md).
+
+## Nguồn dữ liệu
+
+© HSL (Helsinki Region Transport), giấy phép CC BY 4.0.
