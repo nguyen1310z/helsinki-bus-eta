@@ -16,6 +16,8 @@ Project cá nhân, phát triển tiếp từ BTL nhóm môn Big Data (CO3137, HC
 
 Những mục chưa đánh dấu thì code hiện vẫn là bản BTL, chạy với dữ liệu giả lập TP.HCM.
 
+Chi tiết từng việc: [docs/tasks](docs/tasks/README.md). Luật cho agent viết code: [AGENTS.md](AGENTS.md).
+
 ## Gom dữ liệu
 
 ```
@@ -26,6 +28,7 @@ python -m src.ingestion.hsl.collector --minutes 5   # chạy thử
 python -m src.ingestion.hsl.check_data              # xem đã gom được gì
 python -m src.ingestion.hsl.fetch_gtfs              # lịch chạy, tải lại mỗi tuần
 python -m src.ingestion.hsl.collector               # chạy lâu dài, Ctrl+C để dừng
+python -m src.ingestion.hsl.make_sample             # cắt mẫu nhỏ để đưa lên git
 ```
 
 Chạy lệnh từ thư mục gốc của repo. Dữ liệu nằm trong `data/bronze` và `data/gtfs`, không đưa lên git. Ý nghĩa các cột: [docs/du_lieu_hsl.md](docs/du_lieu_hsl.md).
