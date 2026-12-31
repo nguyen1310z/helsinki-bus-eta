@@ -1,0 +1,287 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,wheelchair_boarding,platform_code,vehicle_type,digistop_id
+1180121,H2072,Auroran sairaala,Nordenskiöldinkatu,60.191245,24.923673,A,http://aikataulut.hsl.fi/pysakit/fi/1180121.html,0, ,2, ,3,165837
+1284172,H3154,Patola,Käskynhaltijantie,60.234250,24.967530,B,http://aikataulut.hsl.fi/pysakit/fi/1284172.html,0, ,2, ,3,165363
+1362132,H3465,Ylioppilaskylä,Latokartanonkaari 3,60.230600,25.021250,B,http://aikataulut.hsl.fi/pysakit/fi/1362132.html,0, ,2, ,3,165867
+1370107,H3183,Pukinmäen asema,Kehä I,60.242191,24.993492,B,http://aikataulut.hsl.fi/pysakit/fi/1370107.html,0, ,1,11,3,182364
+1381113,H3499,Leppätie,Pukinmäenkaari,60.251610,24.993780,B,http://aikataulut.hsl.fi/pysakit/fi/1381113.html,0, ,0, ,3,232829
+1382169,H3457,Paavolantie,Vilppulantie,60.248820,25.012780,B,http://aikataulut.hsl.fi/pysakit/fi/1382169.html,0, ,0, ,3,182380
+1385174,H3371,Pakkastie,Tullivuorentie,60.248984,25.032642,B,http://aikataulut.hsl.fi/pysakit/fi/1385174.html,0, ,0, ,3,164873
+1391105,H3208,Syystie,Syystie,60.256390,24.997500,B,http://aikataulut.hsl.fi/pysakit/fi/1391105.html,0, ,2, ,3,164880
+1413114,H3407,Tattarisuontie,Tattariharjuntie,60.259330,25.064830,B,http://aikataulut.hsl.fi/pysakit/fi/1413114.html,0, ,2, ,3,165380
+1413115,H3408,Tattarisuontie,Tattariharjuntie,60.258220,25.064130,B,http://aikataulut.hsl.fi/pysakit/fi/1413115.html,0, ,2, ,3,165381
+1433127,H4175,Mekaanikonkatu,Muuntajankatu,60.205200,25.048220,B,http://aikataulut.hsl.fi/pysakit/fi/1433127.html,0, ,2, ,3,165061
+1454184,H4068,Siilitie 13,Siilitie,60.214950,25.044140,B,http://aikataulut.hsl.fi/pysakit/fi/1454184.html,0, ,2, ,3,164761
+1471191,H4400,Sirrikuja,Kontulantie,60.230032,25.077484,B,http://aikataulut.hsl.fi/pysakit/fi/1471191.html,0, ,2, ,3,165355
+1473120,H4542,Fallpakka,Itäväylä,60.231158,25.128382,B,http://aikataulut.hsl.fi/pysakit/fi/1473120.html,0, ,0, ,3,232416
+1541105,H4583,Merikorttitie,Kallvikintie,60.218499,25.133333,B,http://aikataulut.hsl.fi/pysakit/fi/1541105.html,0, ,1, ,3,165650
+1541111,H4577,Lokitie,Kallvikintie,60.210254,25.135887,B,http://aikataulut.hsl.fi/pysakit/fi/1541111.html,0, ,2, ,3,165714
+1541138,H4558,Ramsinniementie,Meri-Rastilan tie 22,60.200277,25.119305,B,http://aikataulut.hsl.fi/pysakit/fi/1541138.html,0, ,2, ,3,165457
+1541167,H4566,Vedenottamontie,Leikosaarentie,60.202946,25.139025,B,http://aikataulut.hsl.fi/pysakit/fi/1541167.html,0, ,2, ,3,164833
+1541193,H4551,Rastila (M),Rastilansilta,60.205644,25.120508,B,http://aikataulut.hsl.fi/pysakit/fi/1541193.html,0, ,2,1,3,165253
+4150219,V1519,Ojahaantie,Vaskivuorentie,60.263917,24.859335,B,http://aikataulut.hsl.fi/pysakit/fi/4150219.html,0, ,2, ,3,166593
+4150297,V1597,Iskostie,Rajatorpantie,60.259070,24.852743,B,http://aikataulut.hsl.fi/pysakit/fi/4150297.html,0, ,2, ,3,166790
+1140102,H1311,Töölöntori,Topeliuksenkatu,60.179920,24.922160,A,http://aikataulut.hsl.fi/pysakit/fi/1140102.html,0, ,2, ,3,166325
+1171120,H2075,Eläintarha,Nordenskiöldinkatu,60.192490,24.930840,A,http://aikataulut.hsl.fi/pysakit/fi/1171120.html,0, ,2, ,3,165794
+1171135,H2074,Eläintarha,Nordenskiöldinkatu,60.192274,24.928174,A,http://aikataulut.hsl.fi/pysakit/fi/1171135.html,0, ,2, ,3,165796
+1284120,H3121,Ruutanatie,Siltavoudintie,60.231920,24.967870,B,http://aikataulut.hsl.fi/pysakit/fi/1284120.html,0, ,2, ,3,164656
+1362118,H3476,Latokartano,Tilanhoitajankaari,60.224450,25.021650,B,http://aikataulut.hsl.fi/pysakit/fi/1362118.html,0, ,2, ,3,165290
+1370109,H3187,Eskolantie,Eskolantie,60.243988,24.994009,B,http://aikataulut.hsl.fi/pysakit/fi/1370109.html,0, ,0,13,3,164766
+1382173,H3366,Tullivuorenkuja,Tullivuorentie,60.244840,25.035030,B,http://aikataulut.hsl.fi/pysakit/fi/1382173.html,0, ,0, ,3,165665
+1385150,H3400,Ilmasillantie,Tattariharjuntie,60.245666,25.045998,B,http://aikataulut.hsl.fi/pysakit/fi/1385150.html,0, ,2, ,3,165467
+1391106,H3267,Syystie,Kirkonkyläntie,60.257330,24.997890,B,http://aikataulut.hsl.fi/pysakit/fi/1391106.html,0, ,0, ,3,166640
+1401148,H3362,Hannukselanpolku,Tapulikaupungintie,60.279751,25.011087,B,http://aikataulut.hsl.fi/pysakit/fi/1401148.html,0, ,0, ,3,165509
+1401154,H3491,Lyhtytie,Tapulikaupungintie,60.279192,25.016589,B,http://aikataulut.hsl.fi/pysakit/fi/1401154.html,0, ,0, ,3,304906
+1402145,H3357,Kämnerintie,Tapulikaupungintie,60.278020,25.024280,B,http://aikataulut.hsl.fi/pysakit/fi/1402145.html,0, ,0, ,3,165224
+1414136,H3500,Jakomäen ostosk.,Huokotie,60.261692,25.075170,B,http://aikataulut.hsl.fi/pysakit/fi/1414136.html,0, ,2, ,3,164591
+1414147,H3513,Somerikkopolku,Somerikkotie,60.259790,25.084570,B,http://aikataulut.hsl.fi/pysakit/fi/1414147.html,0, ,2, ,3,182410
+1414155,H3515,Kuussillantie,Somerikkotie,60.260990,25.086220,B,http://aikataulut.hsl.fi/pysakit/fi/1414155.html,0, ,2, ,3,166382
+1541169,H4568,Iiluodontie,Leikosaarentie,60.203687,25.144121,B,http://aikataulut.hsl.fi/pysakit/fi/1541169.html,0, ,2, ,3,166414
+4150265,V1565,Myyrmäen asema,Jönsaksentie,60.260899,24.856700,B,http://aikataulut.hsl.fi/pysakit/fi/4150265.html,0,4000006,2,20,3,232791
+4150298,V1598,Iskostie,Rajatorpantie,60.259312,24.852308,B,http://aikataulut.hsl.fi/pysakit/fi/4150298.html,0, ,2, ,3,166791
+1040130,H1224,Fredrikinkatu,Etel. Rautatiekatu,60.170160,24.929950,A,http://aikataulut.hsl.fi/pysakit/fi/1040130.html,0, ,2, ,3,164984
+1130110,H1305,Hanken,Runeberginkatu,60.171824,24.924038,A,http://aikataulut.hsl.fi/pysakit/fi/1130110.html,0, ,2, ,3,166305
+1140126,H2069,Jäähalli,Nordenskiöldinkatu,60.189366,24.920267,A,http://aikataulut.hsl.fi/pysakit/fi/1140126.html,0, ,2, ,3,166150
+1250120,H3138,Panuntie,Panuntie,60.218830,24.949820,A,http://aikataulut.hsl.fi/pysakit/fi/1250120.html,0, ,2, ,3,166670
+1250133,H2136,Mäkelänkatu,Koskelantie,60.208630,24.944080,A,http://aikataulut.hsl.fi/pysakit/fi/1250133.html,0, ,0, ,3,232469
+1284117,H3119,Oulunkylän tori,Siltavoudintie,60.229906,24.965223,B,http://aikataulut.hsl.fi/pysakit/fi/1284117.html,0, ,2,13,3,164653
+1284156,H3114,Paturintie,Mäkitorpantie,60.227020,24.956060,A,http://aikataulut.hsl.fi/pysakit/fi/1284156.html,0, ,2, ,3,164662
+1362128,H3471,Viikin normaalikoulu,Tilanhoitajankaari,60.228220,25.027870,B,http://aikataulut.hsl.fi/pysakit/fi/1362128.html,0, ,2, ,3,165865
+1370119,H3202,Ukkostie,Kenttätie,60.248674,24.997498,B,http://aikataulut.hsl.fi/pysakit/fi/1370119.html,0, ,0, ,3,164875
+1381105,H3260,Malmin asema,Kirkonkyläntie,60.250516,25.009336,B,http://aikataulut.hsl.fi/pysakit/fi/1381105.html,0,1000005,0,13,3,166204
+1383107,H3244,Pihlajistontie,Pihlajamäentie,60.230920,25.010180,B,http://aikataulut.hsl.fi/pysakit/fi/1383107.html,0, ,2, ,3,166614
+1383111,H3248,Malmin hautausmaa,Pihlajamäentie,60.236760,25.022250,B,http://aikataulut.hsl.fi/pysakit/fi/1383111.html,0, ,2, ,3,303500
+1402152,H3345,Hatuntekijänkuja,Tapulikaupungintie,60.276948,25.034623,B,http://aikataulut.hsl.fi/pysakit/fi/1402152.html,0, ,2, ,3,165358
+1431136,H4066,Siilitie 11,Siilitie,60.212300,25.038220,B,http://aikataulut.hsl.fi/pysakit/fi/1431136.html,0, ,2, ,3,164706
+1454114,H4288,Kurkimäki,Myllymestarintie,60.227857,25.071726,B,http://aikataulut.hsl.fi/pysakit/fi/1454114.html,0, ,2, ,3,232528
+1531115,H4571,Vuosaari (M),Valkopaadentie,60.207650,25.144190,B,http://aikataulut.hsl.fi/pysakit/fi/1531115.html,0,1000010,2,12,3,164716
+1541142,H4556,Fokkatori,Meri-Rastilan tie 12,60.202370,25.117250,B,http://aikataulut.hsl.fi/pysakit/fi/1541142.html,0, ,2, ,3,165459
+1541143,H4559,Harbonkatu,Meri-Rastilan tie 21,60.200630,25.122950,B,http://aikataulut.hsl.fi/pysakit/fi/1541143.html,0, ,2, ,3,165460
+4150204,V1504,Myyrmäen asema,Jönsaksentie,60.260780,24.856420,B,http://aikataulut.hsl.fi/pysakit/fi/4150204.html,0,4000006,1,18,3,166778
+1122127,H2104,Savonkatu,Savonkatu,60.195050,24.935780,A,http://aikataulut.hsl.fi/pysakit/fi/1122127.html,0, ,2, ,3,165599
+1130103,H1307,Apollonkatu,Runeberginkatu,60.176924,24.922563,A,http://aikataulut.hsl.fi/pysakit/fi/1130103.html,0, ,2, ,3,166302
+1173148,H2102,Pasilan asema,Ratapihantie,60.197700,24.935060,A,http://aikataulut.hsl.fi/pysakit/fi/1173148.html,0,1000004,2,24,3,165824
+1220434,H0612,Pasilan asema,Ratapihantie,60.199479,24.934134,A,http://aikataulut.hsl.fi/pysakit/fi/1220434.html,0, ,1,43,0,165918
+1250115,H3063,Joukolanpuisto,Koskelantie,60.212456,24.956471,A,http://aikataulut.hsl.fi/pysakit/fi/1250115.html,0, ,2, ,3,165940
+1250117,H3135,Käpylän paloasema,Kullervonkatu,60.216382,24.956012,A,http://aikataulut.hsl.fi/pysakit/fi/1250117.html,0, ,2, ,3,164700
+1284118,H3118,Oulunkylän tori,Siltavoudintie,60.229679,24.964574,B,http://aikataulut.hsl.fi/pysakit/fi/1284118.html,0, ,2,14,3,164654
+1284188,H3117,Kylänvanhimmantie,Mäkitorpantie,60.228768,24.962465,B,http://aikataulut.hsl.fi/pysakit/fi/1284188.html,0, ,2, ,3,164668
+1352143,H2289,Torpparinmäentie,Kuusmiehenkaari,60.256371,24.945852,B,http://aikataulut.hsl.fi/pysakit/fi/1352143.html,0, ,0, ,3,165034
+1362116,H3473,Tilanhoitajankaari,Tilanhoitajankaari,60.225640,25.023570,B,http://aikataulut.hsl.fi/pysakit/fi/1362116.html,0, ,2, ,3,165289
+1362127,H3472,Viikin normaalikoulu,Tilanhoitajankaari,60.228060,25.027920,B,http://aikataulut.hsl.fi/pysakit/fi/1362127.html,0, ,2, ,3,165864
+1370103,H3160,Isonpellontie,Pukinmäenkaari,60.239869,24.979868,B,http://aikataulut.hsl.fi/pysakit/fi/1370103.html,0, ,2, ,3,165370
+1382150,H3181,Vanha Helsingintie,Vanha Helsingintie,60.242388,25.019264,B,http://aikataulut.hsl.fi/pysakit/fi/1382150.html,0, ,0, ,3,308583
+1385172,H3367,Tullivuorenkuja,Tullivuorentie,60.245140,25.034940,B,http://aikataulut.hsl.fi/pysakit/fi/1385172.html,0, ,0, ,3,165667
+1401103,H3281,Kytöpolku,Suutarilantie,60.271450,24.992060,B,http://aikataulut.hsl.fi/pysakit/fi/1401103.html,0, ,0, ,3,165672
+1401180,H3294,Hannukselanpolku,Suutarilantie,60.279544,25.009547,B,http://aikataulut.hsl.fi/pysakit/fi/1401180.html,0, ,0, ,3,165510
+1402122,H3346,Tapulikaupungintie,Tapulikaupungintie,60.278380,25.031710,B,http://aikataulut.hsl.fi/pysakit/fi/1402122.html,0, ,0, ,3,165048
+1414144,H3508,Maratontie,Jakomäentie,60.254010,25.078160,B,http://aikataulut.hsl.fi/pysakit/fi/1414144.html,0, ,2, ,3,303451
+1541120,H4578,Lokitie,Vuosaarentie,60.209576,25.137193,B,http://aikataulut.hsl.fi/pysakit/fi/1541120.html,0, ,2, ,3,164800
+1541137,H4557,Ramsinniementie,Meri-Rastilan tie 15,60.200056,25.119638,B,http://aikataulut.hsl.fi/pysakit/fi/1541137.html,0, ,2, ,3,165456
+1541146,H4564,Kallahdenniemi,Leikosaarentie,60.202220,25.133900,B,http://aikataulut.hsl.fi/pysakit/fi/1541146.html,0, ,2, ,3,165341
+1250112,H3060,Kalervonkatu,Koskelantie,60.209380,24.947610,A,http://aikataulut.hsl.fi/pysakit/fi/1250112.html,0, ,2, ,3,165937
+1250116,H3064,Joukolanpuisto,Koskelantie,60.212380,24.955360,A,http://aikataulut.hsl.fi/pysakit/fi/1250116.html,0, ,2, ,3,165941
+1362129,H3470,Erik Spåren tie,Tilanhoitajankaari,60.231120,25.030530,B,http://aikataulut.hsl.fi/pysakit/fi/1362129.html,0, ,2, ,3,166048
+1370108,H3184,Pukinmäen asema,Kehä I,60.241659,24.992802,B,http://aikataulut.hsl.fi/pysakit/fi/1370108.html,0, ,2,12,3,182365
+1381107,H3268,Syystie,Kirkonkyläntie,60.256360,24.999360,B,http://aikataulut.hsl.fi/pysakit/fi/1381107.html,0, ,2, ,3,164877
+1382175,H3370,Pakkastie,Tullivuorentie,60.248712,25.032461,B,http://aikataulut.hsl.fi/pysakit/fi/1382175.html,0, ,0, ,3,164870
+1382176,H3444,Ala-Malmin tori,Pikkalankatu,60.250558,25.012180,B,http://aikataulut.hsl.fi/pysakit/fi/1382176.html,0,1000006,2,21,3,165321
+1384147,H3397,Valuraudantie,Tattariharjuntie,60.244151,25.040137,B,http://aikataulut.hsl.fi/pysakit/fi/1384147.html,0, ,2, ,3,165662
+1391108,H3269,Vanha Tapanilantie,Kirkonkyläntie,60.258862,24.993022,B,http://aikataulut.hsl.fi/pysakit/fi/1391108.html,0, ,0, ,3,166641
+1401134,H3289,Häräntie,Kiertotähdentie,60.279310,24.997880,B,http://aikataulut.hsl.fi/pysakit/fi/1401134.html,0, ,0, ,3,166127
+1403127,H3304,Soinintie,Suutarilantie,60.266650,24.992960,B,http://aikataulut.hsl.fi/pysakit/fi/1403127.html,0, ,0, ,3,164849
+1413117,H3410,Haukkakatu,Tattariharjuntie,60.262640,25.068340,B,http://aikataulut.hsl.fi/pysakit/fi/1413117.html,0, ,2, ,3,165258
+1414140,H3504,Jakomäentie 10,Jakomäentie,60.255373,25.069856,B,http://aikataulut.hsl.fi/pysakit/fi/1414140.html,0, ,2, ,3,164595
+1414143,H3509,Maratontie,Jakomäentie,60.253900,25.078060,B,http://aikataulut.hsl.fi/pysakit/fi/1414143.html,0, ,2, ,3,166631
+1433103,H4173,Valurinkatu,Mekaanikonkatu,60.202508,25.045333,B,http://aikataulut.hsl.fi/pysakit/fi/1433103.html,0, ,0, ,3,240082
+1433105,H4698,Asentajanpuisto,Mekaanikonkatu,60.198552,25.040861,B,http://aikataulut.hsl.fi/pysakit/fi/1433105.html,0, ,0, ,3,240487
+1473113,H4893,Mellunmäki (M),Kontulantie,60.237558,25.110535,B,http://aikataulut.hsl.fi/pysakit/fi/1473113.html,0,1000014,0,18,3,365599
+4500206,V5006,Tapaninkyläntie,Tammiston kauppatie,60.265171,24.972449,B,http://aikataulut.hsl.fi/pysakit/fi/4500206.html,0, ,2, ,3,182744
+1173132,H2193,Ilmattarentie,Koskelantie,60.207810,24.941300,A,http://aikataulut.hsl.fi/pysakit/fi/1173132.html,0, ,2, ,3,165607
+1250107,H3091,Väinölänkuja,Käpyläntie,60.213967,24.958716,A,http://aikataulut.hsl.fi/pysakit/fi/1250107.html,0, ,2, ,3,165934
+1250114,H3062,Olympiakylä,Koskelantie,60.211080,24.952030,A,http://aikataulut.hsl.fi/pysakit/fi/1250114.html,0, ,1, ,3,165939
+1334191,H2336,Taidemaalarinkatu,Kuninkaantammenkiert,60.261939,24.886983,B,http://aikataulut.hsl.fi/pysakit/fi/1334191.html,0, ,0, ,3,164566
+1353121,H2448,Yhdyskunnantie,Yhdyskunnantie,60.255072,24.952666,B,http://aikataulut.hsl.fi/pysakit/fi/1353121.html,0, ,0, ,3,232530
+1370118,H3201,Kenttätie,Kenttätie,60.247872,24.992179,B,http://aikataulut.hsl.fi/pysakit/fi/1370118.html,0, ,0, ,3,164767
+1370128,H3498,Leppätie,Pukinmäenkaari,60.251330,24.994430,B,http://aikataulut.hsl.fi/pysakit/fi/1370128.html,0, ,0, ,3,303454
+1391101,H3205,Suvitie,Syystie,60.253970,24.994100,B,http://aikataulut.hsl.fi/pysakit/fi/1391101.html,0, ,0, ,3,164769
+1401133,H3286,Kiertotähdenkuja,Kiertotähdentie,60.278350,24.994220,B,http://aikataulut.hsl.fi/pysakit/fi/1401133.html,0, ,0, ,3,165680
+1402127,H3359,Henrik Forsiuksen t.,Tapulikaupungintie,60.278700,25.020380,B,http://aikataulut.hsl.fi/pysakit/fi/1402127.html,0, ,0, ,3,165221
+1402150,H3344,Hatuntekijänkuja,Tapulikaupungintie,60.276650,25.034320,B,http://aikataulut.hsl.fi/pysakit/fi/1402150.html,0, ,2, ,3,165357
+1413113,H3406,Jarrutie,Tattariharjuntie,60.252280,25.062290,B,http://aikataulut.hsl.fi/pysakit/fi/1413113.html,0, ,2, ,3,166671
+1414138,H3502,Jakomäentie 6,Jakomäentie,60.258840,25.071470,B,http://aikataulut.hsl.fi/pysakit/fi/1414138.html,0, ,2, ,3,164593
+1433128,H4176,Mekaanikonkatu,Muuntajankatu,60.205210,25.047740,B,http://aikataulut.hsl.fi/pysakit/fi/1433128.html,0, ,2, ,3,165062
+1473105,H4361,Pyhätunturintie,Mellunmäentie,60.237049,25.119380,B,http://aikataulut.hsl.fi/pysakit/fi/1473105.html,0, ,2, ,3,165483
+1473106,H4360,Pyhätunturintie,Mellunmäentie,60.236898,25.121612,B,http://aikataulut.hsl.fi/pysakit/fi/1473106.html,0, ,2, ,3,165239
+1473119,H4541,Fallpakka,Itäväylä,60.231229,25.129173,B,http://aikataulut.hsl.fi/pysakit/fi/1473119.html,0, ,0, ,3,232682
+1140104,H1317,Linnankoskenkatu,Topeliuksenkatu 25,60.184840,24.917000,A,http://aikataulut.hsl.fi/pysakit/fi/1140104.html,0, ,2, ,3,166327
+1284123,H3122,Patola,Siltavoudintie,60.233585,24.966674,B,http://aikataulut.hsl.fi/pysakit/fi/1284123.html,0, ,2, ,3,165362
+1284182,H3113,Kylävoudintie,Mäkitorpantie,60.224961,24.952743,A,http://aikataulut.hsl.fi/pysakit/fi/1284182.html,0, ,2, ,3,165344
+1335100,H2684,Kuninkaantammenaukio,Kuninkaantammenkiert,60.259220,24.893294,B,http://aikataulut.hsl.fi/pysakit/fi/1335100.html,0, ,0, ,3,308734
+1354101,H2677,Sysiniitty,Kuusmiehentie,60.255933,24.929095,B,http://aikataulut.hsl.fi/pysakit/fi/1354101.html,0, ,0, ,3,365640
+1382166,H3448,Soidintie,Malminkaari,60.252600,25.013940,B,http://aikataulut.hsl.fi/pysakit/fi/1382166.html,0, ,2, ,3,165317
+1401104,H3280,Kytöpolku,Suutarilantie,60.272090,24.992200,B,http://aikataulut.hsl.fi/pysakit/fi/1401104.html,0, ,0, ,3,165673
+1401105,H3283,Siltamäen ostosk.,Riimusauvantie,60.275320,24.991120,B,http://aikataulut.hsl.fi/pysakit/fi/1401105.html,0, ,0, ,3,165559
+1402121,H3347,Tapulikaupungintie,Tapulikaupungintie,60.278630,25.030010,B,http://aikataulut.hsl.fi/pysakit/fi/1402121.html,0, ,0, ,3,165047
+1431130,H4178,Siilitie (M),Siilitie 1,60.206214,25.044957,B,http://aikataulut.hsl.fi/pysakit/fi/1431130.html,0, ,2,2,3,165615
+1433107,H4696,Puusepänkatu,Laivalahdenkatu,60.193985,25.036618,B,http://aikataulut.hsl.fi/pysakit/fi/1433107.html,0, ,0, ,3,240547
+1471118,H4405,Kontula (M),Kontulantie,60.236426,25.087403,B,http://aikataulut.hsl.fi/pysakit/fi/1471118.html,0,1000007,2,21,3,166115
+1541118,H4589,Mustalahdentie,Kallvikintie,60.223172,25.135715,B,http://aikataulut.hsl.fi/pysakit/fi/1541118.html,0, ,2, ,3,165444
+4500213,V5013,Tapaninkyläntie,Tapaninkyläntie,60.265227,24.974032,B,http://aikataulut.hsl.fi/pysakit/fi/4500213.html,0, ,1, ,3,182745
+1040275,H1245,Kamppi,Sisäterminaali E,60.169022,24.931713,A,http://aikataulut.hsl.fi/pysakit/fi/1040275.html,0,1000001,0,45,3,240588
+1250111,H3059,Kalervonkatu,Koskelantie,60.208850,24.947160,A,http://aikataulut.hsl.fi/pysakit/fi/1250111.html,0, ,2, ,3,165936
+1362115,H3474,Tilanhoitajankaari,Tilanhoitajankaari,60.225670,25.024020,B,http://aikataulut.hsl.fi/pysakit/fi/1362115.html,0, ,2, ,3,165288
+1362125,H3463,Viikki,Latokartanonkaari,60.228500,25.014230,B,http://aikataulut.hsl.fi/pysakit/fi/1362125.html,0, ,2, ,3,165572
+1381123,H3266,Malmin sairaala,Kirkonkyläntie,60.253417,25.002849,B,http://aikataulut.hsl.fi/pysakit/fi/1381123.html,0, ,1, ,3,164576
+1384161,H3403,Harkkoraudantie,Tattariharjuntie,60.247537,25.056134,B,http://aikataulut.hsl.fi/pysakit/fi/1384161.html,0, ,2, ,3,165466
+1401112,H3292,Vaskipellontie,Revontulentie,60.278230,25.005740,B,http://aikataulut.hsl.fi/pysakit/fi/1401112.html,0, ,0, ,3,166143
+1401155,H3493,Lyhtytie,Tapulikaupungintie,60.278987,25.017328,B,http://aikataulut.hsl.fi/pysakit/fi/1401155.html,0, ,0, ,3,304838
+1402126,H3356,Puistolan asema,Tapuliaukio,60.275290,25.035440,B,http://aikataulut.hsl.fi/pysakit/fi/1402126.html,0,1000011,2,14,3,165685
+1413118,H3496,Hevosmiehenkatu,Tattariharjuntie,60.255113,25.063618,B,http://aikataulut.hsl.fi/pysakit/fi/1413118.html,0, ,0, ,3,232735
+1414137,H3503,Jakomäentie 6,Jakomäentie,60.259321,25.071821,B,http://aikataulut.hsl.fi/pysakit/fi/1414137.html,0, ,2, ,3,164592
+1433113,H4036,Laivalahdenportti,Linnanrakentajantie,60.193514,25.034875,B,http://aikataulut.hsl.fi/pysakit/fi/1433113.html,0, ,2, ,3,166225
+1472113,H4408,Tanhuantie,Kontulantie,60.237348,25.098132,B,http://aikataulut.hsl.fi/pysakit/fi/1472113.html,0, ,2, ,3,166370
+1474122,H4292,Kivikonlaita,Kehä I,60.236447,25.042149,B,http://aikataulut.hsl.fi/pysakit/fi/1474122.html,0, ,0, ,3,317205
+1474189,H4293,Kivikontie,Myllymestarintie,60.230860,25.054144,B,http://aikataulut.hsl.fi/pysakit/fi/1474189.html,0, ,2,1,3,232455
+1541144,H4560,Harbonkatu,Meri-Rastilan tie,60.200576,25.122604,B,http://aikataulut.hsl.fi/pysakit/fi/1541144.html,0, ,2, ,3,165461
+1171122,H2073,Auroran sairaala,Nordenskiöldinkatu,60.191432,24.925502,A,http://aikataulut.hsl.fi/pysakit/fi/1171122.html,0, ,2, ,3,165601
+1173115,H2358,Pasilan asema,Ratapihantie,60.199101,24.934785,A,http://aikataulut.hsl.fi/pysakit/fi/1173115.html,0, ,1,45,3,505221
+1284151,H3111,Oltermannintie,Mäkitorpantie,60.223037,24.948899,A,http://aikataulut.hsl.fi/pysakit/fi/1284151.html,0, ,1, ,3,165342
+1284175,H3156,Mikkolantie,Käskynhaltijantie,60.236090,24.972540,B,http://aikataulut.hsl.fi/pysakit/fi/1284175.html,0, ,2, ,3,232633
+1383114,H3249,Hiekkakiventie,Pihlajamäentie,60.238590,25.020950,B,http://aikataulut.hsl.fi/pysakit/fi/1383114.html,0, ,2, ,3,164828
+1391113,H3274,Santerlantie,Kirkonkyläntie,60.263665,24.983768,B,http://aikataulut.hsl.fi/pysakit/fi/1391113.html,0, ,0, ,3,166131
+1414135,H3501,Jakomäen ostosk.,Huokotie,60.261683,25.074917,B,http://aikataulut.hsl.fi/pysakit/fi/1414135.html,0, ,2, ,3,164590
+1414146,H3510,Louhikkotie,Somerikkotie,60.256206,25.081786,B,http://aikataulut.hsl.fi/pysakit/fi/1414146.html,0, ,2, ,3,182409
+1433104,H4174,Valurinkatu,Mekaanikonkatu,60.202353,25.044897,B,http://aikataulut.hsl.fi/pysakit/fi/1433104.html,0, ,0, ,3,240018
+1433108,H5022,Puusepänkatu,Laivalahdenkatu,60.196221,25.039085,B,http://aikataulut.hsl.fi/pysakit/fi/1433108.html,0, ,0, ,3,240491
+1541104,H4584,Merikorttitie,Kallvikintie,60.217074,25.132550,B,http://aikataulut.hsl.fi/pysakit/fi/1541104.html,0, ,2, ,3,166744
+1541140,H4562,Halkaisijantie,Meri-Rastilan tie 38,60.201360,25.127320,B,http://aikataulut.hsl.fi/pysakit/fi/1541140.html,0, ,2, ,3,165339
+1541218,H4686,Koukkusaarentie,Kallvikintie,60.213023,25.134417,B,http://aikataulut.hsl.fi/pysakit/fi/1541218.html,0, ,0, ,3,308587
+4160232,V1632,Silvola,Vantaanlaaksontie,60.264956,24.883094,B,http://aikataulut.hsl.fi/pysakit/fi/4160232.html,0, ,0, ,3,308900
+1173107,H2183,Messukeskus,Ratapihantie,60.202980,24.933230,A,http://aikataulut.hsl.fi/pysakit/fi/1173107.html,0, ,2, ,3,165813
+1173127,H2105,Teollisuuskatu,Ratapihantie,60.196940,24.935858,A,http://aikataulut.hsl.fi/pysakit/fi/1173127.html,0, ,2,23,3,165820
+1382123,H3254,Ala-Malmi,Vanha Helsingintie,60.247545,25.011400,B,http://aikataulut.hsl.fi/pysakit/fi/1382123.html,0, ,1, ,3,166395
+1382141,H3375,Teerisuontie,Teerisuontie,60.253567,25.021075,B,http://aikataulut.hsl.fi/pysakit/fi/1382141.html,0, ,0, ,3,165308
+1382151,H3497,Vanha Helsingintie,Vanha Helsingintie,60.242431,25.018041,B,http://aikataulut.hsl.fi/pysakit/fi/1382151.html,0, ,0, ,3,308584
+1383109,H3246,Meripihkatie,Pihlajamäentie,60.232902,25.012773,B,http://aikataulut.hsl.fi/pysakit/fi/1383109.html,0, ,2, ,3,166616
+1383112,H3247,Malmin hautausmaa,Pihlajamäentie,60.235950,25.021770,B,http://aikataulut.hsl.fi/pysakit/fi/1383112.html,0, ,2, ,3,303399
+1385162,H3404,Harkkoraudantie,Tattariharjuntie,60.247661,25.055742,B,http://aikataulut.hsl.fi/pysakit/fi/1385162.html,0, ,0, ,3,165468
+1401124,H3291,Revontulentie,Revontulentie,60.279250,25.004510,B,http://aikataulut.hsl.fi/pysakit/fi/1401124.html,0, ,0, ,3,164693
+1414141,H3507,Kaadekuja,Jakomäentie,60.253679,25.073413,B,http://aikataulut.hsl.fi/pysakit/fi/1414141.html,0, ,2, ,3,166273
+1431109,H4882,Kettulehto,Siilitie,60.207980,25.039660,B,http://aikataulut.hsl.fi/pysakit/fi/1431109.html,0, ,0, ,3,327123
+1433106,H5023,Asentajanpuisto,Mekaanikonkatu,60.198894,25.041099,B,http://aikataulut.hsl.fi/pysakit/fi/1433106.html,0, ,0, ,3,240474
+1454129,H4534,Kivikontie,Myllymestarintie,60.229672,25.055249,B,http://aikataulut.hsl.fi/pysakit/fi/1454129.html,0, ,0,2,3,309935
+4160211,V1611,Vaskivuori,Vaskivuorentie,60.263156,24.870636,B,http://aikataulut.hsl.fi/pysakit/fi/4160211.html,0, ,2, ,3,166792
+1250108,H3090,Väinölänkuja,Käpyläntie,60.214369,24.958432,A,http://aikataulut.hsl.fi/pysakit/fi/1250108.html,0, ,1, ,3,165935
+1250119,H3137,Panuntie,Panuntie,60.219220,24.949480,A,http://aikataulut.hsl.fi/pysakit/fi/1250119.html,0, ,2, ,3,166669
+1284174,H3155,Mikkolantie,Käskynhaltijantie,60.235414,24.970416,B,http://aikataulut.hsl.fi/pysakit/fi/1284174.html,0, ,2, ,3,165364
+1370104,H3159,Isonpellontie,Käskynhaltijantie,60.239800,24.979353,B,http://aikataulut.hsl.fi/pysakit/fi/1370104.html,0, ,2, ,3,165371
+1381102,H3259,Malmin asema,Kirkonkyläntie 1,60.250200,25.009170,B,http://aikataulut.hsl.fi/pysakit/fi/1381102.html,0,1000005,0,16,3,166201
+1381106,H3255,Malmin asema,Kirkonkyläntie 1,60.250270,25.009300,B,http://aikataulut.hsl.fi/pysakit/fi/1381106.html,0,1000005,0,15,3,166205
+1382116,H3251,Riihenkulma,Vanha Helsingintie,60.243360,25.015300,B,http://aikataulut.hsl.fi/pysakit/fi/1382116.html,0, ,0, ,3,166209
+1382142,H3374,Teerisuontie,Teerisuontie,60.253420,25.020976,B,http://aikataulut.hsl.fi/pysakit/fi/1382142.html,0, ,0, ,3,165309
+1382170,H3458,Paavolantie,Vilppulantie,60.248654,25.011145,B,http://aikataulut.hsl.fi/pysakit/fi/1382170.html,0, ,0, ,3,166397
+1401111,H3293,Vaskipellontie,Suutarilantie,60.278180,25.006930,B,http://aikataulut.hsl.fi/pysakit/fi/1401111.html,0, ,0, ,3,165503
+1401136,H3290,Revontulentie,Revontulentie,60.279820,25.004050,B,http://aikataulut.hsl.fi/pysakit/fi/1401136.html,0, ,0, ,3,164694
+1402132,H3530,"Puistolan as., tulo",Tapuliaukio,60.275477,25.034827,B,http://aikataulut.hsl.fi/pysakit/fi/1402132.html,0,1000011,0,15,3,310939
+1413112,H3405,Jarrutie,Tattariharjuntie,60.253050,25.063210,B,http://aikataulut.hsl.fi/pysakit/fi/1413112.html,0, ,2, ,3,165721
+1414154,H3516,Kalteentie,Kalteentie,60.264413,25.084080,B,http://aikataulut.hsl.fi/pysakit/fi/1414154.html,0, ,1, ,3,166381
+1431133,H4063,Siilitie 9,Siilitie,60.209329,25.037957,B,http://aikataulut.hsl.fi/pysakit/fi/1431133.html,0, ,2, ,3,164752
+1431134,H4064,Siilitie 9,Siilitie,60.209253,25.037943,B,http://aikataulut.hsl.fi/pysakit/fi/1431134.html,0, ,2, ,3,164753
+1431137,H4067,Siilitie 13,Siilitie,60.214870,25.044180,B,http://aikataulut.hsl.fi/pysakit/fi/1431137.html,0, ,2, ,3,164755
+1454100,H4323,Kurkimäki,Myllymestarintie,60.228239,25.071640,B,http://aikataulut.hsl.fi/pysakit/fi/1454100.html,0, ,0, ,3,308585
+1541139,H4561,Halkaisijantie,Meri-Rastilan tie 23,60.201399,25.127851,B,http://aikataulut.hsl.fi/pysakit/fi/1541139.html,0, ,2, ,3,165338
+1541145,H4563,Kallahdenniemi,Leikosaarentie,60.202173,25.134084,B,http://aikataulut.hsl.fi/pysakit/fi/1541145.html,0, ,2, ,3,165340
+1140122,H1310,Töölöntori,Topeliuksenkatu,60.179548,24.922394,A,http://aikataulut.hsl.fi/pysakit/fi/1140122.html,0, ,2, ,3,182127
+1250113,H3061,Olympiakylä,Koskelantie,60.210911,24.952459,A,http://aikataulut.hsl.fi/pysakit/fi/1250113.html,0, ,1, ,3,165938
+1334192,H2337,Taidemaalarinkatu,Kuninkaantammenkiert,60.262234,24.886876,B,http://aikataulut.hsl.fi/pysakit/fi/1334192.html,0, ,0, ,3,164567
+1382113,H3250,Hiekkakiventie,Pihlajamäentie,60.240179,25.021039,B,http://aikataulut.hsl.fi/pysakit/fi/1382113.html,0, ,2, ,3,164826
+1382115,H3252,Riihenkulma,Vanha Helsingintie,60.243454,25.015466,B,http://aikataulut.hsl.fi/pysakit/fi/1382115.html,0, ,0, ,3,166070
+1382165,H3447,Soidintie,Malminkaari,60.253150,25.015070,B,http://aikataulut.hsl.fi/pysakit/fi/1382165.html,0, ,0, ,3,165316
+1391109,H3270,Vanha Tapanilantie,Kirkonkyläntie,60.258466,24.993692,B,http://aikataulut.hsl.fi/pysakit/fi/1391109.html,0, ,0, ,3,166545
+1403126,H3303,Soinintie,Suutarilantie,60.266900,24.993440,B,http://aikataulut.hsl.fi/pysakit/fi/1403126.html,0, ,0, ,3,164848
+1413116,H3409,Haukkakatu,Tattariharjuntie,60.262410,25.068380,B,http://aikataulut.hsl.fi/pysakit/fi/1413116.html,0, ,2, ,3,165382
+1414145,H3511,Louhikkotie,Somerikkotie,60.256866,25.082448,B,http://aikataulut.hsl.fi/pysakit/fi/1414145.html,0, ,2, ,3,232304
+1431129,H4177,Siilitie (M),Siilitie,60.206444,25.044670,B,http://aikataulut.hsl.fi/pysakit/fi/1431129.html,0, ,2,3,3,165614
+1431135,H4065,Siilitie 11,Siilitie,60.212680,25.038780,B,http://aikataulut.hsl.fi/pysakit/fi/1431135.html,0, ,2, ,3,164754
+1471117,H4404,Kontula (M),Kontulantie,60.236080,25.085120,B,http://aikataulut.hsl.fi/pysakit/fi/1471117.html,0,1000007,2,22,3,166114
+1541162,H4574,Vuosaari (M),Valkopaadentie,60.207592,25.144089,B,http://aikataulut.hsl.fi/pysakit/fi/1541162.html,0,1000010,2,14,3,164804
+1541168,H4567,Iiluodontie,Leikosaarentie,60.203695,25.144711,B,http://aikataulut.hsl.fi/pysakit/fi/1541168.html,0, ,2, ,3,166413
+1541192,H4552,Rastila (M),Karavaanisilta,60.205800,25.119710,B,http://aikataulut.hsl.fi/pysakit/fi/1541192.html,0, ,2,3,3,165462
+4160212,V1612,Vaskivuori,Vaskivuorentie,60.263299,24.869046,B,http://aikataulut.hsl.fi/pysakit/fi/4160212.html,0, ,1, ,3,166612
+4160299,V1699,Silvola,Vaskivuorentie,60.265094,24.881640,B,http://aikataulut.hsl.fi/pysakit/fi/4160299.html,0, ,2, ,3,182692
+1040284,H1254,Kamppi,Sisäterminaali E,60.168800,24.930930,A,http://aikataulut.hsl.fi/pysakit/fi/1040284.html,0,1000001,0,54,3,240680
+1140105,H1316,Linnankoskenkatu,Topeliuksenkatu 10,60.184790,24.916890,A,http://aikataulut.hsl.fi/pysakit/fi/1140105.html,0, ,2, ,3,166328
+1173108,H2184,Messukeskus,Ratapihantie,60.202600,24.932900,A,http://aikataulut.hsl.fi/pysakit/fi/1173108.html,0, ,2, ,3,165814
+1284154,H3112,Kylävoudintie,Mäkitorpantie,60.224827,24.952153,A,http://aikataulut.hsl.fi/pysakit/fi/1284154.html,0, ,2, ,3,165876
+1335101,H2683,Kuninkaantammenaukio,Kuninkaantammenkiert,60.259203,24.892578,B,http://aikataulut.hsl.fi/pysakit/fi/1335101.html,0, ,0, ,3,308735
+1362119,H3467,Latokartanonkaari,Tilanhoitajankaari,60.233000,25.030990,B,http://aikataulut.hsl.fi/pysakit/fi/1362119.html,0, ,2, ,3,166045
+1362131,H3466,Ylioppilaskylä,Latokartanonkaari,60.230780,25.021390,B,http://aikataulut.hsl.fi/pysakit/fi/1362131.html,0, ,2, ,3,165866
+1370120,H3203,Ukkostie,Kenttätie,60.248550,24.997340,B,http://aikataulut.hsl.fi/pysakit/fi/1370120.html,0, ,0, ,3,164876
+1381120,H3263,Malmin tori,Kirkonkyläntie,60.251435,25.008352,B,http://aikataulut.hsl.fi/pysakit/fi/1381120.html,0, ,0, ,3,166390
+1382135,H3563,Malmin asema,Kirkonkyläntie,60.250077,25.008584,B,http://aikataulut.hsl.fi/pysakit/fi/1382135.html,0,1000005,0,18,3,308329
+1382186,H3373,Teerisuonkuja,Teerisuontie,60.250970,25.025610,B,http://aikataulut.hsl.fi/pysakit/fi/1382186.html,0, ,0, ,3,164790
+1383108,H3245,Meripihkatie,Pihlajamäentie,60.232015,25.010839,B,http://aikataulut.hsl.fi/pysakit/fi/1383108.html,0, ,2, ,3,166615
+1391191,H3302,Laukkipäänpolku,Tapaninvainiontie,60.261090,24.990150,B,http://aikataulut.hsl.fi/pysakit/fi/1391191.html,0, ,0, ,3,166138
+1401131,H3287,Kiertotähdenkuja,Kiertotähdentie,60.278630,24.995180,B,http://aikataulut.hsl.fi/pysakit/fi/1401131.html,0, ,0, ,3,166126
+1401132,H3284,Siltamäki,Riimusauvantie,60.276818,24.990048,B,http://aikataulut.hsl.fi/pysakit/fi/1401132.html,0, ,0, ,3,165679
+1541141,H4555,Fokkatori,Meri-Rastilan tie,60.202284,25.117090,B,http://aikataulut.hsl.fi/pysakit/fi/1541141.html,0, ,2, ,3,165458
+1130139,H1163,Hanken,Arkadiankatu,60.171204,24.926277,A,http://aikataulut.hsl.fi/pysakit/fi/1130139.html,0, ,0, ,3,232055
+1140125,H2070,Jäähalli,Nordenskiöldinkatu,60.189340,24.919700,A,http://aikataulut.hsl.fi/pysakit/fi/1140125.html,0, ,2, ,3,166149
+1250118,H3136,Käpylän paloasema,Kullervonkatu,60.216190,24.956420,A,http://aikataulut.hsl.fi/pysakit/fi/1250118.html,0, ,2, ,3,164701
+1284149,H3139,Käpylän asema,Panuntie,60.220693,24.948304,A,http://aikataulut.hsl.fi/pysakit/fi/1284149.html,0, ,2,11,3,303408
+1284150,H3140,Käpylän asema,Panuntie,60.221035,24.947585,A,http://aikataulut.hsl.fi/pysakit/fi/1284150.html,0, ,2,12,3,303356
+1351132,H2676,Sysiniitty,Kuusmiehentie,60.255889,24.930862,B,http://aikataulut.hsl.fi/pysakit/fi/1351132.html,0, ,0, ,3,365639
+1354102,H2685,Paloheinän maja,Pakilantie,60.255044,24.918044,B,http://aikataulut.hsl.fi/pysakit/fi/1354102.html,0, ,0, ,3,308737
+1370110,H3188,Eskolantie,Eskolantie,60.243240,24.994510,B,http://aikataulut.hsl.fi/pysakit/fi/1370110.html,0, ,0,14,3,164874
+1382163,H3446,Ala-Malmin tori,Malminkaari,60.251520,25.012150,B,http://aikataulut.hsl.fi/pysakit/fi/1382163.html,0,1000006,0,25,3,165314
+1382185,H3441,Ala-Malmin tori,Pikkalankatu 3,60.249940,25.011878,B,http://aikataulut.hsl.fi/pysakit/fi/1382185.html,0,1000006,0,24,3,165322
+1382187,H3372,Teerisuonkuja,Teerisuontie,60.250910,25.025570,B,http://aikataulut.hsl.fi/pysakit/fi/1382187.html,0, ,0, ,3,164791
+1391112,H3273,Santerlantie,Kirkonkyläntie,60.263873,24.983940,B,http://aikataulut.hsl.fi/pysakit/fi/1391112.html,0, ,0, ,3,166130
+1413119,H3495,Hevosmiehenkatu,Tattariharjuntie,60.256148,25.064080,B,http://aikataulut.hsl.fi/pysakit/fi/1413119.html,0, ,0, ,3,232779
+1414139,H3505,Jakomäentie 10,Jakomäentie,60.254989,25.069711,B,http://aikataulut.hsl.fi/pysakit/fi/1414139.html,0, ,2, ,3,164594
+1471190,H4401,Sirrikuja,Kontulantie,60.230810,25.078720,B,http://aikataulut.hsl.fi/pysakit/fi/1471190.html,0, ,2, ,3,166119
+1472114,H4409,Tanhuantie,Kontulantie,60.237011,25.099470,B,http://aikataulut.hsl.fi/pysakit/fi/1472114.html,0, ,2, ,3,165210
+1474121,H4305,Kivikonlaita,Kehä I,60.237052,25.045040,B,http://aikataulut.hsl.fi/pysakit/fi/1474121.html,0, ,0, ,3,240792
+4150268,V1568,Honkasuo,Raappavuorentie,60.258852,24.842938,B,http://aikataulut.hsl.fi/pysakit/fi/4150268.html,0, ,0, ,3,232107
+1130104,H1308,Apollonkatu,Runeberginkatu,60.174445,24.921975,A,http://aikataulut.hsl.fi/pysakit/fi/1130104.html,0, ,2, ,3,166303
+1284189,H3116,Kylänvanhimmantie,Mäkitorpantie,60.228820,24.962220,B,http://aikataulut.hsl.fi/pysakit/fi/1284189.html,0, ,2, ,3,164669
+1352144,H2288,Torpparinmäentie,Kuusmiehenkaari,60.257060,24.944090,B,http://aikataulut.hsl.fi/pysakit/fi/1352144.html,0, ,0, ,3,164920
+1353120,H2447,Yhdyskunnantie,Vanha Tuusulantie,60.254756,24.955283,B,http://aikataulut.hsl.fi/pysakit/fi/1353120.html,0, ,0, ,3,232536
+1354100,H2686,Paloheinän maja,Pakilantie,60.254856,24.917898,B,http://aikataulut.hsl.fi/pysakit/fi/1354100.html,0, ,0, ,3,308736
+1370112,H3190,Kenttätie,Eskolantie,60.247341,24.991605,B,http://aikataulut.hsl.fi/pysakit/fi/1370112.html,0, ,0, ,3,165418
+1381103,H3258,Malmin asema,Kirkonkyläntie,60.250150,25.009510,B,http://aikataulut.hsl.fi/pysakit/fi/1381103.html,0,1000005,0,12,3,166202
+1381121,H3264,Malmin tori,Kirkonkyläntie,60.251900,25.007157,B,http://aikataulut.hsl.fi/pysakit/fi/1381121.html,0, ,2, ,3,166391
+1381126,H3265,Malmin sairaala,Kirkonkyläntie,60.253667,25.003117,B,http://aikataulut.hsl.fi/pysakit/fi/1381126.html,0, ,0, ,3,309586
+1382124,H3253,Ala-Malmi,Vanha Helsingintie,60.247231,25.011223,B,http://aikataulut.hsl.fi/pysakit/fi/1382124.html,0, ,2, ,3,166396
+1384151,H3401,Ilmasillantie,Tattariharjuntie,60.245751,25.047642,B,http://aikataulut.hsl.fi/pysakit/fi/1384151.html,0, ,2, ,3,165465
+1385148,H3398,Valuraudantie,Tattariharjuntie,60.244353,25.039944,B,http://aikataulut.hsl.fi/pysakit/fi/1385148.html,0, ,2, ,3,165556
+1402144,H3358,Kämnerintie,Tapulikaupungintie,60.278020,25.026590,B,http://aikataulut.hsl.fi/pysakit/fi/1402144.html,0, ,0, ,3,165223
+1414142,H3506,Kaadekuja,Jakomäentie,60.253800,25.073310,B,http://aikataulut.hsl.fi/pysakit/fi/1414142.html,0, ,2, ,3,164596
+1414148,H3512,Somerikkopolku,Somerikkotie,60.259663,25.084168,B,http://aikataulut.hsl.fi/pysakit/fi/1414148.html,0, ,2, ,3,182411
+1414156,H3514,Kuussillantie,Somerikkotie,60.260800,25.086000,B,http://aikataulut.hsl.fi/pysakit/fi/1414156.html,0, ,2, ,3,166383
+1431108,H4049,Herttoniemi (M),Herttoniemi(M),60.195439,25.031624,B,http://aikataulut.hsl.fi/pysakit/fi/1431108.html,0,1000013,0,19,3,166214
+1431131,H4179,Näätätie,Siilitie,60.207053,25.041649,B,http://aikataulut.hsl.fi/pysakit/fi/1431131.html,0, ,2, ,3,165422
+4150277,V1577,Raappavuorentie,Rajatorpantie,60.259030,24.844529,B,http://aikataulut.hsl.fi/pysakit/fi/4150277.html,0, ,2, ,3,380218
+1173133,H2194,Ilmattarentie,Koskelantie,60.207530,24.939860,A,http://aikataulut.hsl.fi/pysakit/fi/1173133.html,0, ,2, ,3,165822
+1284121,H3120,Ruutanatie,Siltavoudintie,60.230740,24.966710,B,http://aikataulut.hsl.fi/pysakit/fi/1284121.html,0, ,2, ,3,164657
+1284152,H3110,Oltermannintie,Mäkitorpantie,60.222449,24.947274,A,http://aikataulut.hsl.fi/pysakit/fi/1284152.html,0, ,2, ,3,165343
+1284155,H3115,Paturintie,Mäkitorpantie,60.227480,24.957150,A,http://aikataulut.hsl.fi/pysakit/fi/1284155.html,0, ,2, ,3,164661
+1284178,H3157,Oulunkylän rantap.,Käskynhaltijantie,60.237019,24.974606,B,http://aikataulut.hsl.fi/pysakit/fi/1284178.html,0, ,2, ,3,165367
+1362105,H3242,Viikki,Lahdenväylä,60.228652,25.011971,B,http://aikataulut.hsl.fi/pysakit/fi/1362105.html,0, ,2, ,3,164561
+1362113,H3178,Latokartano,Viikintie,60.223712,25.021976,B,http://aikataulut.hsl.fi/pysakit/fi/1362113.html,0, ,2, ,3,165287
+1362130,H3469,Erik Spåren tie,Tilanhoitajankaari,60.230520,25.029880,B,http://aikataulut.hsl.fi/pysakit/fi/1362130.html,0, ,2, ,3,166049
+1362133,H3468,Latokartanonkaari,Tilanhoitajankaari,60.233660,25.030900,B,http://aikataulut.hsl.fi/pysakit/fi/1362133.html,0, ,2, ,3,240562
+1381101,H3256,Malmin asema,Malminkaari,60.249951,25.009400,B,http://aikataulut.hsl.fi/pysakit/fi/1381101.html,0,1000005,0,11,3,166200
+1391104,H3206,Suvitie,Syystie,60.253240,24.993710,B,http://aikataulut.hsl.fi/pysakit/fi/1391104.html,0, ,0, ,3,164770
+1391190,H3301,Laukkipäänpolku,Tapaninvainiontie,60.261540,24.990910,B,http://aikataulut.hsl.fi/pysakit/fi/1391190.html,0, ,0, ,3,166137
+1401106,H3285,Siltamäki,Kiertotähdentie,60.277400,24.990900,B,http://aikataulut.hsl.fi/pysakit/fi/1401106.html,0, ,0, ,3,165674
+1401107,H3282,Siltamäen ostosk.,Riimusauvantie,60.274970,24.991170,B,http://aikataulut.hsl.fi/pysakit/fi/1401107.html,0, ,0, ,3,165675
+1401135,H3288,Häräntie,Kiertotähdentie,60.279530,24.998570,B,http://aikataulut.hsl.fi/pysakit/fi/1401135.html,0, ,0, ,3,164751
+1402128,H3360,Henrik Forsiuksen t.,Tapulikaupungintie,60.278150,25.022280,B,http://aikataulut.hsl.fi/pysakit/fi/1402128.html,0, ,0, ,3,165222
+1413158,H3412,Suurmetsäntie,Suurmetsäntie,60.262901,25.070647,B,http://aikataulut.hsl.fi/pysakit/fi/1413158.html,0, ,1, ,3,165872
+1431111,H4040,Herttoniemi (M),Herttoniemi(M),60.195080,25.030830,B,http://aikataulut.hsl.fi/pysakit/fi/1431111.html,0,1000013,0,17,3,166216
+1473109,H4410,Mellunmäki (M),Kontulantie,60.237824,25.108995,B,http://aikataulut.hsl.fi/pysakit/fi/1473109.html,0,1000014,2,17,3,164719
+1541047,H4588,Mustalahdentie,Kallvikintie,60.222197,25.134159,B,http://aikataulut.hsl.fi/pysakit/fi/1541047.html,0, ,0, ,3,308899
+1541166,H4565,Vedenottamontie,Leikosaarentie,60.202975,25.140168,B,http://aikataulut.hsl.fi/pysakit/fi/1541166.html,0, ,2, ,3,164832
+1541207,H4581,Koukkusaarentie,Kallvikintie,60.214358,25.134009,B,http://aikataulut.hsl.fi/pysakit/fi/1541207.html,0, ,2, ,3,308586
+4150220,V1520,Ojahaantie,Vaskivuorentie,60.263692,24.859619,B,http://aikataulut.hsl.fi/pysakit/fi/4150220.html,0, ,1, ,3,166782
